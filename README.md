@@ -9,6 +9,10 @@
   <img src="https://img.shields.io/badge/beginner-friendly-ff69b4" alt="beginner friendly">
 </p>
 
+<p align="center">
+  <img src="demo.png" alt="Hash-Buster running natively on macOS" width="640">
+</p>
+
 ---
 
 ## ✨ What is this?
@@ -79,6 +83,15 @@ for any damage, loss or misuse.
 ## 📄 License
 
 macOS conversion by **C.Studva**. The underlying program is open-source under the MIT license, kept in this repository (see `LICENSE`).
+
+## 🍎 More macOS conversions by C.Studva
+
+Same idea — popular Linux tools, packaged to run **natively on your Mac**:
+
+- [**theHarvester**](https://github.com/reapersapprentice/theHarvester-macOS) — OSINT emails, subdomains & names for a domain
+- [**Eagle Eye**](https://github.com/reapersapprentice/EagleEye-macOS) — find someone's social profiles from a photo
+- [**Sublist3r**](https://github.com/reapersapprentice/Sublist3r-macOS) — fast subdomain enumeration
+- [**httptunnel**](https://github.com/reapersapprentice/httptunnel-macOS) — tunnel a data stream over HTTP
 
 ---
 
